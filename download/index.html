@@ -45,7 +45,11 @@
       head.textContent = "กำลังดาวน์โหลด…";
       note.textContent = "ถ้าไฟล์ไม่เริ่มโหลดเอง กดปุ่มสีเขียวด้านล่าง";
       exe.textContent = "ดาวน์โหลดอีกครั้ง";
-      location.href = exe.href;
+      // OBS-115: โหลดครั้งแรกผ่านตัวนับใน iframe ที่ซ่อนไว้ ผู้ใช้อยู่หน้านี้ต่อแม้ตัวนับล่ม
+      // ปุ่มเขียว "ดาวน์โหลดอีกครั้ง" ชี้ GitHub ตรง = ทางสำรองเงียบๆ ไม่ต้องบอกผู้ใช้ (Joonchun 2026-12-24)
+      var f = document.createElement("iframe"); f.style.display = "none"; f.src = exe.href; document.body.appendChild(f);
+      exe.href = "https://github.com/kpearth/kp-race-engineer-releases/releases/latest/download/KP-Race-Engineer-Setup.exe";
+      exe.rel = "nofollow";
     } else {
       head.textContent = "เปิดลิงก์นี้บนคอมพิวเตอร์";
       note.textContent = "KP Race Engineer ใช้ได้บน Windows 10 / 11 เท่านั้น บันทึกลิงก์นี้ไว้แล้วเปิดบนคอมที่เล่น iRacing";
