@@ -631,6 +631,11 @@
         pick(n); n.focus();
       });
     });
+    // มาจากหน้า /download (คนที่โหลด .exe เอง) = เปิดแท็บ ไฟล์ .exe ให้เลย (Joonchun 2026-12-24)
+    if (location.hash === "#install-exe") {
+      pick(document.getElementById("tab-exe"));
+      document.getElementById("install").scrollIntoView();
+    }
   })();
 
   // กล่องวิทยุบน hero: วนคำที่วิศวกรพูดจริง (หยุดเมื่อผู้ใช้ตั้งค่าลดการเคลื่อนไหว)
