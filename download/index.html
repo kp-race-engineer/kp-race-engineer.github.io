@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ลิงก์สั้นสำหรับแปะในเพจ: /download → ตัวนับ kp-download → ตัวติดตั้งล่าสุด
+     คอม Windows: โหลดทันที / มือถือและเครื่องอื่น: ไม่โหลด บอกให้เปิดบนคอม -->
+<title>ดาวน์โหลด KP Race Engineer</title>
+<meta name="description" content="วิศวกรและสปอตเตอร์พูดภาษาไทยทางวิทยุ สำหรับ iRacing ด้วยเสียงคนไทยจริง ฟรี">
+<link rel="canonical" href="https://kp-race-engineer.github.io/download/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kp-race-engineer.github.io/download/">
+<meta property="og:title" content="ดาวน์โหลด KP Race Engineer ฟรี">
+<meta property="og:description" content="วิศวกรแข่งรถพูดไทยสำหรับ iRacing ด้วยเสียงคนไทยจริง สำหรับ Windows 10 / 11">
+<meta property="og:image" content="https://kp-race-engineer.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="th_TH">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../kp_logo.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; text-align: center; background: #111316; color: #f2f4f7; font: 17px/1.7 "Leelawadee UI", "Noto Sans Thai", "Segoe UI", sans-serif; }
+  main { max-width: 460px; }
+  img { width: 88px; height: auto; }
+  h1 { font-size: 25px; line-height: 1.4; margin: 14px 0 6px; }
+  p { margin: 0 0 18px; color: #c9cdd3; }
+  .btn { display: block; padding: 13px 18px; margin: 0 0 12px; border-radius: 10px; background: #13804a; color: #fff; font-weight: 700; text-decoration: none; }
+  .btn.alt { background: none; border: 1px solid #5b626c; }
+  .btn:focus-visible { outline: 3px solid #6aa6e8; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../kp_logo.png" alt="KP Race Engineer">
+  <h1 id="head">ดาวน์โหลด KP Race Engineer</h1>
+  <p id="note">โปรแกรมนี้ใช้บนคอมพิวเตอร์ Windows 10 / 11</p>
+  <a class="btn" id="exe" href="https://kp-download.kp-race-engineer.workers.dev/setup">ดาวน์โหลด .exe</a>
+  <a class="btn alt" href="../#install">ดูวิธีติดตั้ง</a>
+</main>
+<script>
+  (function () {
+    var exe = document.getElementById("exe"), head = document.getElementById("head"), note = document.getElementById("note");
+    if (/Windows NT/.test(navigator.userAgent)) {
+      head.textContent = "กำลังดาวน์โหลด…";
+      note.textContent = "ถ้าไฟล์ไม่เริ่มโหลดเอง กดปุ่มสีเขียวด้านล่าง";
+      exe.textContent = "ดาวน์โหลดอีกครั้ง";
+      location.href = exe.href;
+    } else {
+      head.textContent = "เปิดลิงก์นี้บนคอมพิวเตอร์";
+      note.textContent = "KP Race Engineer ใช้ได้บน Windows 10 / 11 เท่านั้น บันทึกลิงก์นี้ไว้แล้วเปิดบนคอมที่เล่น iRacing";
+      exe.hidden = true; exe.style.display = "none";
+    }
+  })();
+</script>
+</body>
+</html>
