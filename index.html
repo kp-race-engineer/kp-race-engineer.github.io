@@ -257,6 +257,27 @@
   .closing h2 { font-size: 38px; }
   .closing .get { justify-content: center; }
 
+  /* เลี้ยงกาแฟผู้พัฒนา (Joonchun 2026-12-25) */
+  #coffee { background: radial-gradient(700px 320px at 20% 0%, rgba(233,160,78,.14), transparent 70%); }
+  .coffee { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: center; max-width: 920px; margin: 0 auto;
+    background: linear-gradient(180deg, #2d241a, var(--panel) 65%); border: 1px solid var(--accent); border-radius: 20px; padding: 36px 40px; }
+  .coffee .qr { background: #fff; border-radius: 16px; padding: 10px; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+  .coffee .qr img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+  .coffee .save { display: block; text-align: center; margin-top: 12px; font-size: 14px; color: var(--muted); }
+  .coffee .save:hover { color: var(--strong); }
+  .coffee .eyebrow { color: var(--accent); }
+  .coffee h2 { font-size: 32px; }
+  .coffee p { margin: 12px 0 0; font-size: 16.5px; }
+  .coffee .check { margin-top: 22px; border: 1px solid var(--control); background: var(--panel2); border-radius: 12px; padding: 14px 18px; }
+  .coffee .check b { display: block; color: var(--control); font-size: 14px; }
+  .coffee .check .acct { color: var(--strong); font-weight: 700; font-size: 17px; margin-top: 4px; }
+  .coffee .check .warn { color: #ff6f66; font-size: 14.5px; margin-top: 6px; }
+  @media (max-width: 760px) {
+    .coffee { grid-template-columns: 1fr; padding: 28px 22px; gap: 24px; text-align: center; }
+    .coffee .qr { max-width: 240px; margin: 0 auto; }
+    .coffee .check { text-align: left; }
+  }
+
   footer { padding: 30px 0 44px; color: var(--muted); font-size: 13px; text-align: center; }
   footer a { color: var(--muted); }
 
@@ -598,7 +619,30 @@
       <a class="badge-link store-link" href="https://apps.microsoft.com/detail/9P68GB0S7SFK?mode=direct" rel="noopener">
         <img src="img/ms-store-badge.svg" alt="ติดตั้งจาก Microsoft Store" width="168" height="56">
       </a>
-      <a class="btn ghost" href="https://kp-download.kp-race-engineer.workers.dev/setup" rel="nofollow">ดาวน์โหลด .exe</a>
+      <a class="btn green" href="https://kp-download.kp-race-engineer.workers.dev/setup" rel="nofollow">ดาวน์โหลด .exe</a>
+    </div>
+  </div>
+</section>
+
+<!-- เลี้ยงกาแฟผู้พัฒนา (Joonchun 2026-12-25: ไว้ล่างสุดของหน้า) QR พร้อมเพย์ไฟล์เดียวกับในโปรแกรม -->
+<section id="coffee">
+  <div class="wrap">
+    <div class="coffee">
+      <div>
+        <div class="qr"><img src="img/donate-qr.png" alt="QR พร้อมเพย์ เลี้ยงกาแฟผู้พัฒนา KP Race Engineer" width="487" height="487" loading="lazy"></div>
+        <a class="save" href="img/donate-qr.png" download="KP-Race-Engineer-QR.png">Download QR Code<br>สแกนจากรูปในแอปธนาคาร</a>
+      </div>
+      <div>
+        <div class="eyebrow">สนับสนุนผู้พัฒนา</div>
+        <h2>เลี้ยงกาแฟผู้พัฒนา</h2>
+        <p>KP Race Engineer ใช้ได้ฟรีทุกฟีเจอร์</p>
+        <p>อยากส่งกำลังใจ โดยการเลี้ยงกาแฟ<span style="white-space:nowrap">ผู้พัฒนา</span><br>ไม่มีขั้นต่ำ ไม่บังคับ<br>หรือแค่เปิดใช้งานอยู่ ก็ดีใจมากๆแล้วครับ 😊</p>
+        <div class="check">
+          <b>ก่อนโอน ดูชื่อบัญชีให้ตรงนะ</b>
+          <div class="acct">นาย กฤตกร พุกผาสุข<br>บัญชี xxx-x-x0994-x</div>
+          <div class="warn">ผู้พัฒนาไม่เคยทักไปขอเงินทางแชต<br>ถ้าเจอ QR หรือชื่อบัญชีอื่นที่บอกว่าเป็นเรา อย่าโอน</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -608,7 +652,7 @@
 <footer>
   <div class="wrap">
     KP Race Engineer · ใช้กับ iRacing บน Windows · ไม่ได้เกี่ยวข้องกับ iRacing.com Motorsport Simulations · Microsoft Store เป็นเครื่องหมายการค้าของ Microsoft<br>
-    ปุ่มดาวน์โหลด .exe นับจำนวนครั้ง โดยเก็บแค่ประเทศ ผู้ให้บริการเน็ต และชนิดเบราว์เซอร์ ไม่เก็บ IP ไม่ใช้คุกกี้ ลบเองหลัง 1 ปี · <a href="privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="https://www.facebook.com/KPRaceEngineer" target="_blank" rel="noopener">เพจ Facebook</a>
+    ปุ่มดาวน์โหลด .exe นับจำนวนครั้ง โดยเก็บแค่ประเทศ ผู้ให้บริการเน็ต และชนิดเบราว์เซอร์ ไม่เก็บ IP ไม่ใช้คุกกี้ ลบเองหลัง 1 ปี · <a href="#coffee">เลี้ยงกาแฟผู้พัฒนา</a> · <a href="privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="https://www.facebook.com/KPRaceEngineer" target="_blank" rel="noopener">เพจ Facebook</a>
   </div>
 </footer>
 
